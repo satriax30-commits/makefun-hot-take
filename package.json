@@ -1,0 +1,1 @@
+{"description":"One unhedged hot take on code review: it is now the job itself, reading a 400-line pull request in 10 minutes, finding the one wrong assumption, and approving it anyway because fixing it costs more than the bug will.","license":"MIT","name":"makefun-hot-take","private":true,"type":"module","version":"1.0.0"}
